@@ -32,13 +32,7 @@ button { font: inherit; }
   align-items: center;
   font-size: 12px;
 }
-.wordmark { display: inline-flex; align-items: center; gap: 10px; width: fit-content; font-weight: 700; }
-.color-mark { width: 24px; height: 10px; display: flex; overflow: hidden; border-radius: 3px; transform: skew(-5deg); }
-.color-mark i { flex: 1; }
-.color-mark i:nth-child(1) { background: #f1c900; }
-.color-mark i:nth-child(2) { background: #ef5b37; }
-.color-mark i:nth-child(3) { background: #b63a88; }
-.color-mark i:nth-child(4) { background: #3486c7; }
+.wordmark { display: inline-flex; align-items: center; width: fit-content; font-weight: 700; }
 .site-header nav { display: flex; gap: 24px; color: var(--muted); }
 .site-header nav a:hover, .site-header nav a:focus-visible { color: var(--ink); }
 .availability { justify-self: end; color: var(--muted); }

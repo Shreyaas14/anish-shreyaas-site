@@ -2,7 +2,6 @@ export function SiteHeader() {
   return (
     <header className="site-header shell">
       <a className="wordmark" href="/" aria-label="Shreyaas and Anish, home">
-        <span className="color-mark" aria-hidden="true"><i /><i /><i /><i /></span>
         <span>shreyaas &amp; anish</span>
       </a>
       <nav aria-label="Primary navigation">

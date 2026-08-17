@@ -1,5 +1,18 @@
 # vinext-starter
 
+## Writing media
+
+Writing bodies support regular Markdown plus two media blocks:
+
+```md
+![Image caption](/images/example.jpg)
+
+@[Video caption](https://www.youtube.com/watch?v=VIDEO_ID)
+```
+
+Images can use local `/public` paths or HTTPS URLs. Videos can be YouTube,
+Vimeo, or direct `.mp4`, `.webm`, and `.ogg` files.
+
 A clean full-stack starter running on
 [vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and
 Drizzle support.

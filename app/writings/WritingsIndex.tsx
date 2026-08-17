@@ -7,7 +7,7 @@ type Filter = "All" | Author | WritingKind;
 
 export function WritingsIndex({ posts }: { posts: Post[] }) {
   const [filter, setFilter] = useState<Filter>("All");
-  const filters: Filter[] = ["All", "Both", "Shreyaas", "Anish", "Launch", "Entry"];
+  const filters: Filter[] = ["All", "Both", "Anish", "Shreyaas", "Launch", "Entry"];
   const visible = useMemo(() => posts.filter((post) => filter === "All" || post.author === filter || post.kind === filter), [filter, posts]);
 
   return (

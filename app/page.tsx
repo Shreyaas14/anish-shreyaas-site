@@ -8,15 +8,24 @@ export default function Home() {
     <main>
       <SiteHeader />
       <div className="home-column shell">
-      <section id="about" className="about" aria-labelledby="hero-title">
-        <h1 id="hero-title">Shreyaas &amp; Anish</h1>
+      <section className="intro" aria-labelledby="hero-title">
+        <h1 id="hero-title">Independent projects</h1>
         <p>
-          We are friends, builders, and frequent collaborators making useful,
-          curious things across software, systems, and the occasional strange idea.
+          Two friends making useful, curious things across software, systems,
+          and the occasional strange idea.
+        </p>
+      </section>
+
+      <section id="about-us" className="about-us">
+        <h2>About us</h2>
+        <p>
+          We are friends, builders, and frequent collaborators. Anish works where
+          software meets the texture of real operations; Shreyaas builds systems
+          that make complicated coordination easier to understand.
         </p>
         <p>
-          This is a shared index of what we launch, learn, and leave in progress.
-          You can also meet <a href="/shreyaas">Shreyaas</a> and <a href="/anish">Anish</a> separately.
+          This site is our shared index of what we launch, learn, and leave in
+          progress. You can also meet <a href="/anish">Anish</a> and <a href="/shreyaas">Shreyaas</a> separately.
         </p>
       </section>
 

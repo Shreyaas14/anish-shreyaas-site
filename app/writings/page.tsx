@@ -7,7 +7,6 @@ export default function WritingsPage() {
     <main>
       <SiteHeader />
       <section className="page-intro shell">
-        <div className="label">Archive / 2026</div>
         <h1>Writings</h1>
         <p>Launch notes, field notes, and ideas worth returning to.</p>
       </section>

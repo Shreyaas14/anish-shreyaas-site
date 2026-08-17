@@ -20,14 +20,12 @@ export function WritingsIndex({ posts }: { posts: Post[] }) {
         ))}
       </div>
       <div className="archive" aria-live="polite">
-        {visible.map((post, index) => (
+        {visible.map((post) => (
           <a className="archive-row" href={`/writings/${post.slug}`} key={post.slug}>
-            <span className="label">{String(index + 1).padStart(2, "0")}</span>
             <span className="archive-title">{post.title}</span>
-            <span className="label archive-author">{post.author}</span>
-            <span className="label archive-kind">{post.kind}</span>
-            <span className="label archive-date">{post.date}</span>
-            <span className="archive-arrow">↗</span>
+            <span className="archive-author">{post.author}</span>
+            <span className="archive-kind">{post.kind}</span>
+            <span className="archive-date">{post.date}</span>
           </a>
         ))}
       </div>

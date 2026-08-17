@@ -8,8 +8,7 @@ export default function Home() {
     <main>
       <SiteHeader />
       <div className="home-column shell">
-      <section className="intro" aria-labelledby="hero-title">
-        <h1 id="hero-title">Independent projects</h1>
+      <section className="intro">
         <p>
           Two friends making useful, curious things across software, systems,
           and the occasional strange idea.

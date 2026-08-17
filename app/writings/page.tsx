@@ -8,7 +8,7 @@ export default function WritingsPage() {
       <SiteHeader />
       <section className="page-intro shell">
         <h1>Writings</h1>
-        <p>Launch notes, field notes, and ideas worth returning to.</p>
+        <p>Our field notes, findings, launches, and everything in between.</p>
       </section>
       <section className="shell writings-section">
         <WritingsIndex posts={posts} />

@@ -13,7 +13,7 @@ export async function generateMetadata(): Promise<Metadata> {
     icons: { icon: "/favicon.svg", shortcut: "/favicon.svg" },
     openGraph: {
       title: "Anish & Shreyaas",
-      description: "Projects, writings, and experiments made together—and apart.",
+      description: "Projects, writings, and experiments.",
       images: [{ url: "/og.png", width: 1200, height: 630, alt: "Anish and Shreyaas" }],
     },
     twitter: { card: "summary_large_image", images: ["/og.png"] },

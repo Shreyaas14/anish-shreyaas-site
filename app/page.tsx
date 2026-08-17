@@ -10,17 +10,18 @@ export default function Home() {
       <div className="home-column shell">
       <section className="intro">
         <p>
-          Two friends making useful, curious things across software, systems,
-          and the occasional strange idea.
+          Two friends bringing their strange ideas and thoughts to life.
         </p>
       </section>
 
       <section id="about-us" className="about-us">
         <h2>About us</h2>
         <p>
-          We are friends, builders, and frequent collaborators. Anish works where
-          software meets the texture of real operations; Shreyaas builds systems
-          that make complicated coordination easier to understand.
+          We've been friends since the first day we set foot on "campus" at NYU. 
+          Since then, we've worked closely together before in many capacities: 
+          NYU Blockchain & Fintech, Coinbase, and now at Artemis. 
+          One of us (Anish) is an aspiring Product Manager/Product Engineer obsessed with building products people love, approaching problems with technical depth and intention.
+          One of us (Shreyaas) is an aspiring AI Engineer/Researcher obsessed with understanding Artifical Intelligence at a granular level and using it as a tool to unlock the secrets of the universe.
         </p>
         <p>
           This site is our shared index of what we launch, learn, and leave in
@@ -44,7 +45,7 @@ export default function Home() {
       </section>
       <section className="home-note">
         <h2>Currently</h2>
-        <p>Building private agent channels, exploring machine payments, and learning from live systems.</p>
+        <p>Building an agent-to-agent communication framework.</p>
       </section>
       </div>
       <SiteFooter />
